@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#7c3aed" />
+  <meta name="description" content="ASCEND - The Ultimate Anime Gym App. Level up your fitness like a Shadow Monarch, Saiyan Warrior, Soul Reaper, Magic Knight, or Nen User. Auto-tracks reps with your phone's motion sensors." />
+  <meta name="keywords" content="gym app, anime, fitness, solo leveling, dragon ball, bleach, black clover, hunter x hunter, workout tracker, motion tracking" />
+  <meta name="author" content="ASCEND" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ASCEND" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ASCEND — Level Up Your Power" />
+  <meta property="og:description" content="Anime-powered gym tracker with automatic motion sensing" />
+  <meta property="og:type" content="website" />
+
+  <title>ASCEND — Level Up Your Power</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- App Styles -->
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div id="app-root"></div>
+  <div id="overlay-root"></div>
+
+  <!-- Motion Tracking Engine (loaded first) -->
+  <script src="motion.js" defer></script>
+  <!-- Main Application -->
+  <script src="app.js" defer></script>
+</body>
+</html>
